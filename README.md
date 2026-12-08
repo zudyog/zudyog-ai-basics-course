@@ -6,36 +6,29 @@ After the course, you can ask a chatbot for useful work, check the answer, and k
 
 ## Setup
 
-1. Install Ollama. Only the macOS setup was used to test this course; Windows and Linux steps are from the official docs and were not tried here.
+The course uses the chat window of the Ollama app. It was recorded on macOS (Ollama 0.40.21). Windows and Linux were not tried; their rows come from the official docs. App screens can change with updates.
+
+1. Install Ollama.
 
 | System | How | Official page |
 | --- | --- | --- |
 | macOS 14 (Sonoma) or newer | Download from [ollama.com/download](https://ollama.com/download), drag Ollama into Applications, open it | [docs](https://docs.ollama.com/macos) |
 | Windows 10 22H2 or newer | Download from [ollama.com/download](https://ollama.com/download) and run the installer | [docs](https://docs.ollama.com/windows) |
-| Linux | `curl -fsSL https://ollama.com/install.sh \| sh` | [docs](https://docs.ollama.com/linux) |
+| Linux | `curl -fsSL https://ollama.com/install.sh \| sh`, then type `ollama run qwen3` in a terminal | [docs](https://docs.ollama.com/linux) |
 
-2. Open a terminal (macOS: Terminal; Windows: PowerShell) and type:
+2. If the app asks you to create an account, you can choose to use Ollama locally. The demos need no account.
+3. Open a **New Chat** (File menu).
+4. Click the model name under the message box and choose **qwen3**. The first time, it downloads (about 5.2 GB).
+   - Check the name. A model ending in `:cloud` does not run on your computer. On the Mac used for this course, a cloud model was selected at first.
+5. Keep web search (the globe button) off, as in the demos.
+6. Type your message and press Enter. For a new line inside a message, press Shift + Enter.
 
-```
-ollama run qwen3 --think=false
-```
-
-The first run downloads the model (about 5.2 GB). Choose the local model, not a cloud model. `--think=false` hides the long thinking step; the demos were tested this way.
-
-3. Type your message and press Enter.
-
-| Type | What it does |
-| --- | --- |
-| `/clear` | Start a fresh chat (the model forgets the earlier messages) |
-| `"""` | Start and end a message that has several lines |
-| `/bye` | Exit |
-
-How fast it answers depends on your computer. The minimum memory needed was not checked.
+Before an answer, the app shows **Thinking**. This can take from seconds to several minutes: on the Mac used here, one large multiplication took about 8 minutes. How fast it is depends on your computer. The minimum memory needed was not checked.
 
 ## Files
 | File | What it is |
 | --- | --- |
-| [demo-prompts.md](demo-prompts.md) | Every prompt shown in the course, ready to copy |
+| [demo-prompts.md](demo-prompts.md) | The practice prompts for the course, ready to copy |
 | [exercises/](exercises/) | One task per lesson |
 | [prompt-recipe.md](prompt-recipe.md) | Who, Task, Context, Format |
 | [checklist.md](checklist.md) | Check before you trust |

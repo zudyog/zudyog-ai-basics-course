@@ -14,7 +14,8 @@ Replace private parts first, for example "Customer A", or describe the situation
 - A local model in Ollama runs on your computer. Ollama's [FAQ](https://docs.ollama.com/faq) says: "We don't see your prompts or data when you run locally."
 - Ollama also offers cloud models. For those, the same FAQ says prompts and responses are processed to provide the service.
 - Online chatbots receive what you type. Each has its own terms.
-- `ollama run` keeps a history of what you typed on your computer. To stop this, set the `OLLAMA_NOHISTORY` environment variable. Others who use your computer may see saved history.
+- The Ollama app saves your chats on your computer. Others who use your computer may see them.
+- In a terminal, `ollama run` also keeps a history of what you type; the `OLLAMA_NOHISTORY` environment variable stops that.
 - Local use does not replace the rules of your school or workplace.
 
 ## Check my tool

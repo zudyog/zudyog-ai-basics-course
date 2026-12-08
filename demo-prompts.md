@@ -1,6 +1,6 @@
 # Demo prompts
 
-All names and details are made up. Start with `ollama run qwen3 --think=false` (see the [README](README.md)). Type `/clear` before each prompt, except where the section says to keep the same chat. For a prompt with several lines, type `"""` before and after it.
+All names and details are made up. In the Ollama app, choose `qwen3` (see the [README](README.md)). Open a **New Chat** before each prompt, except where the section says to keep the same chat. Paste the whole block, including blank lines.
 
 ## Lesson 1
 ```
